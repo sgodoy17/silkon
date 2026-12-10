@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.13.5
+
+### Patch Changes
+
+- [#71](https://github.com/sgodoy17/silkon/pull/71) [`780e3f5`](https://github.com/sgodoy17/silkon/commit/780e3f5e240e00351d4adc767ef71322ffdcc5f8) Thanks [@sgodoy17](https://github.com/sgodoy17)! - Update some packages
+
 ## 2.13.4
 
 ### Patch Changes
