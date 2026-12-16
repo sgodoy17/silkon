@@ -1,1 +1,1 @@
-export const EmailMessage = (key: string) => `${key} must be an email`;
+export const emailMessage = (key: string) => `${key} must be an email`;

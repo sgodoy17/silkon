@@ -1,1 +1,1 @@
-export const BooleanMessage = (key: string) => `${key} must be a boolean`;
+export const booleanMessage = (key: string) => `${key} must be a boolean`;

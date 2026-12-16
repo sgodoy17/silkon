@@ -1,1 +1,1 @@
-export const ArrayMessage = (key: string) => `${key} must be an array`;
+export const arrayMessage = (key: string) => `${key} must be an array`;
