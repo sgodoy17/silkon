@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.13.6
+
+### Patch Changes
+
+- [#73](https://github.com/sgodoy17/silkon/pull/73) [`2178f48`](https://github.com/sgodoy17/silkon/commit/2178f480f1af0e813976d4f95593cfec0720a392) Thanks [@sgodoy17](https://github.com/sgodoy17)! - Remove enums and replaced them with constants and types definitions
+
 ## 2.13.5
 
 ### Patch Changes
