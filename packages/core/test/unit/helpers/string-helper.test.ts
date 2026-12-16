@@ -11,7 +11,7 @@ describe('StringHelper.sanitize', () => {
     });
 
     it('returns empty string for undefined input', () => {
-      expect(StringHelper.sanitize(undefined as unknown as string, {})).toBe('');
+      expect(StringHelper.sanitize(undefined, {})).toBe('');
     });
   });
 
