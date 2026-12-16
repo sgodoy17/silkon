@@ -1,1 +1,1 @@
-export const StringMessage = (key: string) => `${key} must be a string`;
+export const stringMessage = (key: string) => `${key} must be a string`;

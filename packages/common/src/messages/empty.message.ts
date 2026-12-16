@@ -1,1 +1,1 @@
-export const EmptyMessage = (key: string) => `${key} should not be empty`;
+export const emptyMessage = (key: string) => `${key} should not be empty`;
